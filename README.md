@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Opt-Out
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-opt-out?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-opt-out/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-opt-out?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA opt-outs for [Laravel for Rust](https://laravel.com/rust): an append-only ledger of the consumer's "Do Not Sell or Share My Personal Information" (Cal. Civ. Code §1798.120) and "Limit the Use of My Sensitive Personal Information" (§1798.121) choices, for users and anonymous visitors; Global Privacy Control as a valid opt-out (CCPA Regulations §7025); the 12-month wait before asking to opt back in (§1798.135(c)(4)); an optional endpoint for the links and claiming a visitor's choices on login.
 
 Rust port of [jeffersongoncalves/laravel-ccpa-opt-out](https://github.com/jeffersongoncalves/laravel-ccpa-opt-out).
