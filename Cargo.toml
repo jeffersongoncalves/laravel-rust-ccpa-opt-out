@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-ccpa-opt-out"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "CCPA/CPRA opt-outs for Laravel for Rust: append-only ledger for Do Not Sell or Share and Limit Sensitive PI, Global Privacy Control, 12-month re-ask rule, visitor endpoint and claim on login"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out"
+keywords = ["laravel", "ccpa", "cpra", "opt-out", "gpc"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
