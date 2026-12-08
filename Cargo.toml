@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-ccpa-opt-out"
+name = "jeffersongoncalves-laravel-rust-ccpa-opt-out"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,9 +8,12 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out"
 keywords = ["laravel", "ccpa", "cpra", "opt-out", "gpc"]
 
+[lib]
+name = "laravel_rust_ccpa_opt_out"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+jeffersongoncalves-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
