@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-ccpa-opt-out](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-ccpa-opt-out = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out" }
+laravel-rust-ccpa-opt-out = "0.1"
 ```
 
 ```rust
